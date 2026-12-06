@@ -4,6 +4,15 @@
 ![Python](https://img.shields.io/badge/python-3.11%2B-blue)
 ![Licence](https://img.shields.io/badge/licence-MIT-green)
 
+**En bref**
+- Un assistant qui répond aux questions sur les prix de l'immobilier en Île-de-France (« Quel est le prix au m² à Clichy ? »), à partir des ventes réelles publiées par l'État.
+- Il estime aussi le prix d'un bien, avec une fourchette, grâce à un modèle entraîné sur ces ventes.
+- Chaque chiffre qu'il donne est comparé aux résultats de ses outils avant d'être affiché.
+
+**TL;DR (EN)** — Real-estate assistant for the Paris region built on French open data (DVF): dbt/DuckDB lakehouse, LightGBM price model, LangGraph agent with hybrid RAG and a check that every number in an answer comes from its tools. FastAPI, Streamlit, Docker, CI.
+
+---
+
 **Assistant IA sur le marché immobilier d'Île-de-France**, construit sur les données publiques DVF
 (toutes les ventes immobilières déclarées en France). Le projet couvre toute la chaîne :
 
