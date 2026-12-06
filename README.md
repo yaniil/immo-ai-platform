@@ -1,6 +1,5 @@
 # Immo AI Platform
 
-[![CI](https://github.com/yaniil/immo-ai-platform/actions/workflows/ci.yml/badge.svg)](https://github.com/yaniil/immo-ai-platform/actions/workflows/ci.yml)
 ![Python](https://img.shields.io/badge/python-3.11%2B-blue)
 ![Licence](https://img.shields.io/badge/licence-MIT-green)
 
