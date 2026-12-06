@@ -1,6 +1,6 @@
 # Données et artefacts (régénérés par `immo pipeline`)
 data/
-models/
+/models/
 mlruns/
 mlartifacts/
 
